@@ -169,7 +169,6 @@
             currentId = section.id;
           }
         });
-
         setActiveNav(currentId);
       },
       { passive: true }
@@ -239,7 +238,6 @@
       setMobileMenuState(false);
     });
   });
-
   /* --------------------------------------------------------------------------
      9. Back to Top Button Action
      -------------------------------------------------------------------------- */
