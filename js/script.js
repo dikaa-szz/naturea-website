@@ -176,7 +176,7 @@
   }
 
   /* --------------------------------------------------------------------------
-     6. Scroll Reveal Animation
+     6. Scroll Reveal Animation enevet harga dan 
      -------------------------------------------------------------------------- */
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
