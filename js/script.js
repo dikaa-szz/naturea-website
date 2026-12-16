@@ -239,7 +239,7 @@
     });
   });
   /* --------------------------------------------------------------------------
-     9. Back to Top Button Action
+     9. Kembali ke tombol atas
      -------------------------------------------------------------------------- */
   if (backToTopBtn) {
     backToTopBtn.addEventListener('click', () => {
