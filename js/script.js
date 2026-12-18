@@ -202,7 +202,7 @@
   }
 
   /* --------------------------------------------------------------------------
-     7. Interaksi Hover & Focus pada Product Card
+     7. Interaksi Hover & Focus pada Product kartu
      -------------------------------------------------------------------------- */
   productCards.forEach((card) => {
     card.addEventListener('mouseenter', () => {
