@@ -6,7 +6,6 @@
 
 (function () {
   'use strict';
-
   /**
    * Placeholder nomor WhatsApp bisnis Naturéa (format internasional tanpa tanda +).
    * Ganti dengan nomor WhatsApp resmi Naturéa sebelum publikasi.
